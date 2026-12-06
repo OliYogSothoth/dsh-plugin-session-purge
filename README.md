@@ -1,5 +1,7 @@
 # dsh-plugin-session-purge
 
+[![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
+
 中文 | [English](README.en.md)
 
 **两步删除会话。** DSH 只会归档会话 —— `dsh-client-ui-workspace` 的 README 明写 *"No Session deletion — sessions can be archived but never deleted"*；这个插件补上删除。

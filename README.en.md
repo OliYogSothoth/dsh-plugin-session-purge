@@ -1,5 +1,7 @@
 # dsh-plugin-session-purge
 
+[![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
+
 English | [中文](README.md)
 
 **Two-step session deletion.** DSH only archives sessions — the `dsh-client-ui-workspace` README says it plainly: *"No Session deletion — sessions can be archived but never deleted"*. This plugin adds deletion.
